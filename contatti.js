@@ -53,3 +53,16 @@ grecia:{moto:[],chi:[
 ['Trans Euro Trail · Grecia','https://transeurotrail.org/greece/','','','Referente nazionale e regole.'],
 ['Trekking Hellas','https://trekking.gr/en/camps/karpenisi-summer-camp','+30 210 3310323','','Ufficio di Atene, attivi anche a Karpenisi.']]}
 });
+Object.assign(contatti,{
+marocco:{moto:[
+['Said Rental Moto · Merzouga','https://www.google.com/maps/search/?api=1&query=Said%20Mecanique%20Merzouga%20KTM','+212 6 18 65 92 64','','Enduro 450 KTM e Husqvarna, con officina. Il primo da chiamare: chiedere prezzo, se porta le moto a Fez e se lascia uscire senza guida.'],
+['Riderly · Fez','https://riderly.com/rental-locations/morocco/fes/','','','Suzuki DR-Z 400 e Honda CRF 300 L Rally, ritiro a Fez. Si prenota dal sito.'],
+['Rental Motorbike','https://www.rentalmotorbike.com/viajes/viaje-en-moto-enduro-marruecos-atlas-y-sahara-ktm','','','Viaggi in KTM 450 e 500 EXC con partenza da Fez. Chiedere se noleggiano anche solo le moto.']],
+motoNote:'A Fez si trovano soprattutto maxi-enduro e moto leggere. Le 450 vere sono a Merzouga.',chi:[
+['Gîte Tilougguite','https://www.google.com/maps/search/?api=1&query=Gite%20Tilouguite%20Maroc','+212 6 66 93 13 86','','Chiedere se le piste dal Dades e l’Assif Melloul sono aperte, e se c’è benzina in paese.'],
+['Auberge Ouabas · Agoudim','https://aubergeouabas.dromy.co','+212 6 13 03 28 25','','Chiedere di neve e passi tra Imilchil e Tounfite.'],
+['Obira Oasis · Merzouga','https://www.google.com/maps/search/?api=1&query=Obira%20Oasis%20Merzouga%20Camp','+212 6 66 21 25 87','','Chiedere le due notti, la tenda tra le dune e la benzina verso Tafraoute.'],
+['RUBENAH','https://it.wikiloc.com/percorsi-enduro/marruecos-larga-235851758','','','Ha fatto tutto il giro a ottobre 2025: ha le informazioni più fresche. Si scrive nei commenti di Wikiloc.'],
+['Yus SJC','https://it.wikiloc.com/percorsi-enduro/fez-a-cedre-de-gouraud-circo-jaffar-y-midelt-195767511','','','Ha girato qui a dicembre 2023 e 2024: è la persona giusta per chiedere di neve e ghiaccio.'],
+['advmaroc','http://www.advmaroc.com','','','Raid di dicembre 2017 fino a Zagora, con racconto e tracce sul sito.']]}
+});
