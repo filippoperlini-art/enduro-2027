@@ -33,3 +33,20 @@ chi:[
 ['Numero verde turisti India','https://www.tourism.rajasthan.gov.in/','1800 11 1363','','Numero gratuito dall’India, preso da un elenco non ufficiale.'],
 ['Ufficio stranieri (FRRO)','https://indianfrro.gov.in/','','','Per la zona di frontiera a ovest. Solo dal sito.']]}
 };
+Object.assign(contatti,{
+laos:{moto:[
+['Lao Adv Tours','https://laoadvtours.com','+856 20 91374267','laoadvtours@gmail.com','Luang Prabang. Honda CRF 300 L e 250 L da £45 al giorno, deposito 200 dollari, non trattengono il passaporto. Anche tour guidati.'],
+['Style Motorbikes','https://stylemotorbikes-laos.com','+856 20 91445588','contact@stylemotorbikes.com','Luang Prabang, Vientiane e Pakse. Kawasaki KLX 230, Honda XR 150, Himalayan 450. Ritiro e riconsegna anche in città diverse.'],
+['Golden Trail Travel','https://www.madornomad.com/laos-motorcycle-rental-and-tours/','+84 832 126 699','info@goldentrailtravel.com','Agenzia di Hanoi che organizza tour anche in Laos. Il link è alla guida di Mad or Nomad, con altri noleggi.']],
+motoNote:'Noleggiano moto da 150 a 450 cc: non abbiamo trovato enduro 350–500 in Laos. Chiedere se si può uscire in fuoristrada senza guida.',chi:[
+['Fabrizio Mariani, autore della traccia','https://it.wikiloc.com/percorsi-enduro/laos-north-march-2018-25145889','','','Italiano, ha girato il Laos in moto più volte. Risponde nei commenti della pagina Wikiloc.'],
+['Nam Et-Phou Louey','https://www.namet.org/muang-hiam/','','','Sito dell’area protetta con informazioni su Vieng Thong, giorno 4.']]},
+croazia:{moto:[],chi:[
+['Dinaric Rally','https://dinaricrally.com','+385 95 906 1237','org@untamed.hr','Organizzazione del rally di Knin. Chiedere quali piste sono aperte fuori gara.'],
+['Trans Euro Trail · Croazia','https://transeurotrail.org/croatia/','','','Regole e referenti locali.'],
+['Eco Camp Krka','https://www.campercontact.com/en/md/194802','+385 98 995 1861','','Vicino a Knin, piazzole per mezzi fino a 10 metri. Riserva se l’alloggio non ha posto per il carrello.']]},
+grecia:{moto:[],chi:[
+['Hellas Rally Raid','https://hellasrally.org','+30 693 665 9909','','Organizzazione del rally. Chiedere di piste e chiusure intorno a Karpenisi.'],
+['Trans Euro Trail · Grecia','https://transeurotrail.org/greece/','','','Referente nazionale e regole.'],
+['Trekking Hellas','https://trekking.gr/en/camps/karpenisi-summer-camp','+30 210 3310323','','Ufficio di Atene, attivi anche a Karpenisi.']]}
+});
