@@ -39,8 +39,11 @@ laos:{moto:[
 ['Style Motorbikes','https://stylemotorbikes-laos.com','+856 20 91445588','contact@stylemotorbikes.com','Luang Prabang, Vientiane e Pakse. Kawasaki KLX 230, Honda XR 150, Himalayan 450. Ritiro e riconsegna anche in città diverse.'],
 ['Golden Trail Travel','https://www.madornomad.com/laos-motorcycle-rental-and-tours/','+84 832 126 699','info@goldentrailtravel.com','Agenzia di Hanoi che organizza tour anche in Laos. Il link è alla guida di Mad or Nomad, con altri noleggi.']],
 motoNote:'Noleggiano moto da 150 a 450 cc: non abbiamo trovato enduro 350–500 in Laos. Chiedere se si può uscire in fuoristrada senza guida.',chi:[
-['Fabrizio Mariani, autore della traccia','https://it.wikiloc.com/percorsi-enduro/laos-north-march-2018-25145889','','','Italiano, ha girato il Laos in moto più volte. Risponde nei commenti della pagina Wikiloc.'],
-['Nam Et-Phou Louey','https://www.namet.org/muang-hiam/','','','Sito dell’area protetta con informazioni su Vieng Thong, giorno 4.']]},
+['Fabrizio Mariani','https://it.wikiloc.com/percorsi-enduro/laos-ho-chi-min-trail-august-2017-during-raining-season-21686982','','','Autore della Ho Chi Minh Trail e di due giri nel nord. Risponde nei commenti di Wikiloc: è la prima persona da sentire.'],
+['danou.samnang','https://it.wikiloc.com/percorsi-enduro/ban-pakvet-ban-noun-31392437','','','Autore delle due piste “molto difficili” intorno a Luang Prabang. Chiedere se sono ancora aperte.'],
+['solopaul','https://it.wikiloc.com/percorsi-enduro/laos-day-12-249470444','','','Ha fatto il Laos in enduro a gennaio e febbraio 2026: ha le informazioni più fresche.'],
+['vieux moktar','https://it.wikiloc.com/percorsi-enduro/laos-jour-4-123162693','','','Autore del Jour 4. Scrive in francese.'],
+['Nam Et-Phou Louey','https://www.namet.org/muang-hiam/','','','Sito dell’area protetta con informazioni su Muang Hiam, giorno 4.']]},
 croazia:{moto:[],chi:[
 ['Dinaric Rally','https://dinaricrally.com','+385 95 906 1237','org@untamed.hr','Organizzazione del rally di Knin. Chiedere quali piste sono aperte fuori gara.'],
 ['Trans Euro Trail · Croazia','https://transeurotrail.org/croatia/','','','Regole e referenti locali.'],
